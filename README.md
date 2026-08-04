@@ -1,4 +1,5 @@
 # State Bridge
+<!-- github-readme-standard: full -->
 
 State Bridge is a developer-only Chrome extension for copying selected browser storage from one tab into a controlled debugging target, usually localhost.
 
