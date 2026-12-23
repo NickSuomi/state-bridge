@@ -47,8 +47,8 @@ importers:
         specifier: ^8.4.5
         version: 8.4.5(@types/node@25.5.0)
       vitest:
-        specifier: ^5.1.2
-        version: 5.1.2(@types/node@25.5.0)(jsdom@31.3.0)(vite@8.4.5(@types/node@25.5.0))
+        specifier: ^5.2.0-beta.3
+        version: 5.2.0-beta.3(@types/node@25.5.0)(jsdom@31.3.0)(vite@8.4.5(@types/node@25.5.0))
 
 packages:
 
@@ -263,8 +263,8 @@ packages:
       vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
       vue: ^3.2.25
 
-  '@vitest/mocker@5.1.2':
-    resolution: {integrity: sha512-UGc97wUIy0Ji2+9GxzHEJiOhiwkaukgE7VYcUNnjpX3sWnwQ8XogmNXX4WyOukxYgKb8Nh2XFa7KId0ZjpmVhQ==}
+  '@vitest/mocker@5.2.0-beta.3':
+    resolution: {integrity: sha512-29fVUUNAzcjwoe0eSZzkiZbKgIRTGGxVMIVdQB7+caGMZbiZmnYBNOCz1MXibKVVc0NsharNsHl9hDPjIzfvuw==}
     peerDependencies:
       msw: ^2.4.9 || ^3.0.0
       vite: ^6.0.0 || ^7.0.0 || ^8.0.0
@@ -274,8 +274,8 @@ packages:
       vite:
         optional: true
 
-  '@vitest/spy@5.1.2':
-    resolution: {integrity: sha512-PQl0/3+p9GaY71+MHywN6oyHfLhVDD5kcbm7oNRldA2F0ExMU3S8RQdnpteJ9gFAdK5P6KCgE6LqCpUgy57KzA==}
+  '@vitest/spy@5.2.0-beta.3':
+    resolution: {integrity: sha512-2W5d5eEwAfC4iBnJt9P0B7o9itsGUm0raiEnxpMT6DuoyLw44ZZZxxHGbnbNeeIcZUbONkY/Wi7C0XdoQDBX6w==}
 
   '@volar/language-core@2.4.28':
     resolution: {integrity: sha512-w4qhIJ8ZSitgLAkVay6AbcnC7gP3glYM3fYwKV3srj8m494E3xtrCv6E+bWviiK/8hs6e6t1ij1s2Endql7vzQ==}
@@ -406,8 +406,8 @@ packages:
     resolution: {integrity: sha512-oJFNDJg3kTPwAD1cNn2+WmUq4wFoo09npc3Ydf1D7ED4smRiWrsKnaLxykrTWgyGEcusc87P5dxlAleol9kpkg==}
     engines: {node: '>=20.19.0'}
 
-  es-module-lexer@2.3.2:
-    resolution: {integrity: sha512-poHGpORABojJJucnV9KbOavETW8lBVnphkW77ER5/BQ5Fz7oXSoCNek7IH3vR5nRjdsEz926ibFYX8KtLQmdyw==}
+  es-module-lexer@3.0.6:
+    resolution: {integrity: sha512-dxejjGGOnn4W1HOwgTTXHJS6aFcjtxe78wgC5RqzukY/OtlU7xkXmWN0EwNfYvMO1obVaWVrghLsyqm8ego/qw==}
 
   estree-walker@2.0.2:
     resolution: {integrity: sha512-Rfkk/Mp/DL7JVje3u18FxFujQlTNR2q6QfMSMB7AvCBx91NGj/ba3kCfza0f6dVDbw7YlRf/nDrn7pQrCCyQ/w==}
@@ -737,20 +737,20 @@ packages:
       yaml:
         optional: true
 
-  vitest@5.1.2:
-    resolution: {integrity: sha512-VIa2wXV208WraXUbzH+dQUrGcFpPuaiRA8HlhXS8R6/sy9cynw6OMqGj8fmAlH1hot7huTCtWUE14+FdXU3eLw==}
+  vitest@5.2.0-beta.3:
+    resolution: {integrity: sha512-QwHGyfHwjdWTXZSzhbJG6f2HS4UNouPo6jDRY2kREFcu+FBQDV7CkQYEwiyNe4OlJ6auAf0zGfNFTXxryv1Gog==}
     engines: {node: ^22.12.0 || ^24.0.0 || >=26.0.0}
     hasBin: true
     peerDependencies:
       '@edge-runtime/vm': '*'
       '@opentelemetry/api': ^1.9.0
       '@types/node': ^22.0.0 || >=24.0.0
-      '@vitest/browser-playwright': 5.1.2
-      '@vitest/browser-preview': 5.1.2
+      '@vitest/browser-playwright': 5.2.0-beta.3
+      '@vitest/browser-preview': 5.2.0-beta.3
       '@vitest/browser-webdriverio': ^5.0.0-beta.5 || >=5.0.0
-      '@vitest/coverage-istanbul': 5.1.2
-      '@vitest/coverage-v8': 5.1.2
-      '@vitest/ui': 5.1.2
+      '@vitest/coverage-istanbul': 5.2.0-beta.3
+      '@vitest/coverage-v8': 5.2.0-beta.3
+      '@vitest/ui': 5.2.0-beta.3
       happy-dom: '*'
       jsdom: '*'
       vite: ^6.4.0 || ^7.0.0 || ^8.0.0
@@ -869,7 +869,7 @@ snapshots:
   '@jridgewell/trace-mapping@0.3.31':
     dependencies:
       '@jridgewell/resolve-uri': 3.1.3
-      '@jridgewell/sourcemap-codec': 1.5.5
+      '@jridgewell/sourcemap-codec': 1.6.0
 
   '@one-ini/wasm@0.2.1': {}
 
@@ -965,16 +965,16 @@ snapshots:
       vite: 8.4.5(@types/node@25.5.0)
       vue: 3.5.48(typescript@5.9.3)
 
-  '@vitest/mocker@5.1.2(vite@8.4.5(@types/node@25.5.0))':
+  '@vitest/mocker@5.2.0-beta.3(vite@8.4.5(@types/node@25.5.0))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
-      '@vitest/spy': 5.1.2
+      '@vitest/spy': 5.2.0-beta.3
       estree-walker: 3.0.3
       magic-string: 1.5.2
     optionalDependencies:
       vite: 8.4.5(@types/node@25.5.0)
 
-  '@vitest/spy@5.1.2': {}
+  '@vitest/spy@5.2.0-beta.3': {}
 
   '@volar/language-core@2.4.28':
     dependencies:
@@ -1133,7 +1133,7 @@ snapshots:
 
   entities@9.0.0: {}
 
-  es-module-lexer@2.3.2: {}
+  es-module-lexer@3.0.6: {}
 
   estree-walker@2.0.2: {}
 
@@ -1397,12 +1397,12 @@ snapshots:
       fsevents: 2.3.3
       napi-windows-process-start-time: 0.1.0
 
-  vitest@5.1.2(@types/node@25.5.0)(jsdom@31.3.0)(vite@8.4.5(@types/node@25.5.0)):
+  vitest@5.2.0-beta.3(@types/node@25.5.0)(jsdom@31.3.0)(vite@8.4.5(@types/node@25.5.0)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(vite@8.4.5(@types/node@25.5.0))
+      '@vitest/mocker': 5.2.0-beta.3(vite@8.4.5(@types/node@25.5.0))
       chai: 6.3.0
-      es-module-lexer: 2.3.2
+      es-module-lexer: 3.0.6
       expect-type: 1.4.0
       magic-string: 1.5.2
       obug: 3.0.0
