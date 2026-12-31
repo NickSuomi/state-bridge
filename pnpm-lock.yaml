@@ -5,7 +5,7 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  js-beautify>glob: 15.0.10
+  js-beautify>glob: 15.0.20
   editorconfig@3>minimatch: 11.0.31
 
 importers:
@@ -438,8 +438,8 @@ packages:
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
     os: [darwin]
 
-  glob@15.0.10:
-    resolution: {integrity: sha512-hl78sqljbrc9wePN2ymY7j+5MHz9cke4ts6N8mz319Iviiky46bDXhtP1mInQgxegnnF87aINzYCv+JKpPxA2Q==}
+  glob@15.0.20:
+    resolution: {integrity: sha512-zbhDoU5polLwHCs+HMtGxj9JmcOtIu/hZu1nJ2l5HPpG/63m5/RN+hxbbrkQ482YYTgcOLiU0XL8tTuHACVrzQ==}
     engines: {node: 20 || >=22}
 
   html-encoding-sniffer@7.0.0:
@@ -598,8 +598,8 @@ packages:
   path-browserify@1.0.1:
     resolution: {integrity: sha512-b7uo2UCUOYZcnF/3ID0lulOJi/bafxa1xPe7ZPsammBSpjSWQkjNxlt635YGS2MiR9GjvuXCtz2emr3jbsz98g==}
 
-  path-scurry@4.1.5:
-    resolution: {integrity: sha512-yVN2n74Tx+DidAeKDI3u4qjpzNdlbCKQOYZD9pXJ1AD2FiT/ND3t6Mgvh+bMob/wmJMvY3W2dxHHA39EYmx0NA==}
+  path-scurry@4.1.8:
+    resolution: {integrity: sha512-Mv6fY5Eyc8PaF4BzBYbAWaTzpcF8nEzFF9O6hRVuiPI7TdJg5HYVtqgkilP8HbGAHpfHzI5jtlaB8GDKFMAr3Q==}
     engines: {node: 20 || >=22}
 
   picocolors@1.1.1:
@@ -1153,10 +1153,10 @@ snapshots:
   fsevents@2.3.3:
     optional: true
 
-  glob@15.0.10:
+  glob@15.0.20:
     dependencies:
       minimatch: 11.0.31
-      path-scurry: 4.1.5
+      path-scurry: 4.1.8
 
   html-encoding-sniffer@7.0.0:
     dependencies:
@@ -1181,7 +1181,7 @@ snapshots:
     dependencies:
       config-chain: 1.1.13
       editorconfig: 3.0.2
-      glob: 15.0.10
+      glob: 15.0.20
       js-cookie: 3.0.8
       nopt: 10.0.1
 
@@ -1298,7 +1298,7 @@ snapshots:
 
   path-browserify@1.0.1: {}
 
-  path-scurry@4.1.5: {}
+  path-scurry@4.1.8: {}
 
   picocolors@1.1.1: {}
 
